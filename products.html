@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Plant Store | Produk</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>🌿 Plant Store</h1>
+  <p>Produk Kami</p>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <h3>Menu</h3>
+    <ul>
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="about.html">Tentang Kami</a></li>
+      <li><a class="active" href="products.html">Produk</a></li>
+    </ul>
+  </aside>
+
+  <main class="content">
+    <h2>Tanaman Hias</h2>
+    <hr><br>
+
+    <div class="products">
+
+      <div class="product-card" data-id="monstera" data-nama="Monstera" data-stock="5">
+        <img src="images/monstera.jpg">
+        <h3>Monstera</h3>
+        <p>Harga: Rp 125.000</p>
+        <p>Stok: <b class="stock">5</b></p>
+        <button onclick="beliProduk(this)">Beli via WhatsApp</button>
+      </div>
+
+      <div class="product-card" data-id="sansevieria" data-nama="Sansevieria" data-stock="6">
+        <img src="images/sansevieria.jpg">
+        <h3>Sansevieria</h3>
+        <p>Harga: Rp 65.000</p>
+        <p>Stok: <b class="stock">6</b></p>
+        <button onclick="beliProduk(this)">Beli via WhatsApp</button>
+      </div>
+
+      <div class="product-card" data-id="calathea" data-nama="Calathea" data-stock="4">
+        <img src="images/calathea.jpg">
+        <h3>Calathea</h3>
+        <p>Harga: Rp 90.000</p>
+        <p>Stok: <b class="stock">4</b></p>
+        <button onclick="beliProduk(this)">Beli via WhatsApp</button>
+      </div>
+
+      <div class="product-card" data-id="cactus" data-nama="Kaktus Mini" data-stock="10">
+        <img src="images/cactus.jpg">
+        <h3>Kaktus Mini</h3>
+        <p>Harga: Rp 20.000</p>
+        <p>Stok: <b class="stock">10</b></p>
+        <button onclick="beliProduk(this)">Beli via WhatsApp</button>
+      </div>
+
+      <div class="product-card" data-id="pothos" data-nama="Sirih Gading" data-stock="7">
+        <img src="images/pothos.jpg">
+        <h3>Sirih Gading</h3>
+        <p>Harga: Rp 35.000</p>
+        <p>Stok: <b class="stock">7</b></p>
+        <button onclick="beliProduk(this)">Beli via WhatsApp</button>
+      </div>
+
+      <div class="product-card" data-id="lavender" data-nama="Lavender" data-stock="3">
+        <img src="images/lavender.jpg">
+        <h3>Lavender</h3>
+        <p>Harga: Rp 45.000</p>
+        <p>Stok: <b class="stock">3</b></p>
+        <button onclick="beliProduk(this)">Beli via WhatsApp</button>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+<footer>
+  © 2025 Plant Store
+</footer>
+
+<script src="js/stock.js" defer></script>
+</body>
+</html>
